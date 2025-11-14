@@ -26,8 +26,19 @@ class _MyWidgetState extends State<MyWidget> {
                   compteur++;
                 });
               },
-              child: const Text("incrementer"),
-              )
+              child: Text("incrementer")),
+              ElevatedButton(onPressed: (){
+                setState(() {
+                  compteur = 0;
+                });
+              },
+              child: Text("reinitialiser")),
+              ElevatedButton(onPressed: (){
+                setState(() {
+                  compteur--;
+                });
+              },
+              child: Text("reinitialiser")),
             ],
           ),
         ),
