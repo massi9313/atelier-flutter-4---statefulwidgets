@@ -21,29 +21,40 @@ class _MyWidgetState extends State<MyWidget> {
           child: Column(
             children: [
               Text("la valeur du compteur est : $compteur"),
+
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
               ElevatedButton(onPressed: () {
                 setState(() {
                   compteur++;
                 });
               },
-              child: Text("incrementer")),
+
+              child: const Text("+")),
+
+              const SizedBox(width: 10,),
               ElevatedButton(onPressed: (){
                 setState(() {
                   compteur = 0;
                 });
               },
-              child: Text("reinitialiser")),
+              child: const Text("reinitialiser")),
+              const SizedBox(width: 10),
               ElevatedButton(onPressed: (){
                 setState(() {
                   compteur--;
                 });
               },
-              child: Text("reinitialiser")),
+              child: const Text("-")),
             ],
           ),
+            ]
         ),
       ),
+    ),
     );
+
   }
 }
  
