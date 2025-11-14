@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 void main() {
   runApp(const MyWidget());
 }
+double degre = 0;
  class MyWidget extends StatefulWidget {
   const MyWidget({super.key});
 
@@ -52,6 +53,20 @@ class _MyWidgetState extends State<MyWidget> {
               icon: const Icon(Icons.remove)),
             ],
           ),
+          const SizedBox(height: 20),
+
+          const Text("merci de coisir le degre de rotation"),
+
+          Slider(value: degre,
+          min: 0,
+          max: 360,
+          onChanged: (value) {
+            setState(() {
+              degre = value;
+            });
+          },
+          ),
+          Text("le degre choisi est ${degre.toStringAsFixed(0)}")
             ]
         ),
       ),
