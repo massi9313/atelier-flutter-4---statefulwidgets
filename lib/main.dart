@@ -20,7 +20,14 @@ class _MyWidgetState extends State<MyWidget> {
       home: Scaffold(
         body: Center(
           child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
+              const Text("Atelier 4 -statefulWidget ",
+              style: TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.bold
+              )),
+              const SizedBox(height: 20),
               Text("la valeur du compteur est : $compteur"),
 
               Row(
